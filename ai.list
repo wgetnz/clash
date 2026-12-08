@@ -107,3 +107,9 @@ DOMAIN-SUFFIX,sora.com
 # GeoSite 规则（注意：原文有拼写错误已修正）
 geosite,category-ai-chat-!cn
 geosite,category-ai-!cn
+# muse
+DOMAIN-SUFFIX,muse.ai
+DOMAIN-SUFFIX,metaaivm.com
+DOMAIN,hatch-api.meta.ai
+DOMAIN,auth.meta.com
+DOMAIN,meta.graph.meta.com
